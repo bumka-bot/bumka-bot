@@ -47,3 +47,5 @@ Siate gentili, non perdete il vostro lato buffo e prendetevi cura di voi. ♡
 ୨ৎ Giorno Giovanna  J’adore son calme, sa détermination 
 ୨ৎ Johnny Joestar J’aime son évolution, sa personnalité complexe et son courage
 Ils ont chacun une place spéciale dans mon cœur
+<img width="1920" height="1080" alt="joseph-joestar-1920-x-1080-wallpaper-93a0cxkvrjn9qx7h" src="https://github.com/user-attachments/assets/6dc8c7c0-a35e-44fb-86d7-a14ef495b2a2" />
+

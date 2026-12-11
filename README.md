@@ -40,3 +40,10 @@ Vi chiedo gentilmente di rispettare i miei gusti e di non insistere su argomenti
 Siate gentili, non perdete il vostro lato buffo e prendetevi cura di voi. ♡
 ૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა ✧
 <img width="736" height="1124" alt="dfl6gr1-be3d8fd6-098d-4683-a636-3ce154bc1b9a" src="https://github.com/user-attachments/assets/e1788551-a1da-4aed-938e-74855200d9bc" />
+
+♡ Mes bias ♡
+
+୨ৎ Noriaki Kakyoin J’aime son élégance, sa douceur et son côté mystérieux
+୨ৎ Giorno Giovanna  J’adore son calme, sa détermination 
+୨ৎ Johnny Joestar J’aime son évolution, sa personnalité complexe et son courage
+Ils ont chacun une place spéciale dans mon cœur

@@ -1,7 +1,7 @@
 <img width="400" height="705" alt="738147795-8117b021-0724-4a2a-be11-11e8df041875" src="https://github.com/user-attachments/assets/ec6eb653-188c-447d-88bd-4de34f74db3a" />
 ꒰ა ♡ ໒꒱ **Il piccolo mondo di Lizmeo** ✧
 Pansexual  
-They/Them/Any · 14 anni · 13/10  
+They/Them/Any · 14 anni · 13/10   
 Potete chiamarmi Lizmeo oppure semplicemente Liz!
 **♡ Chi sono**
 Sono una persona gentile, premurosa e piuttosto sensibile. Mi piace stare in compagnia, conoscere nuove persone e fare amicizia. Sono estroversə, vivace e pienə di energia, anche se a volte tendo a pensare troppo alle cose.

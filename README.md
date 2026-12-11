@@ -39,7 +39,7 @@ Vi chiedo gentilmente di rispettare i miei gusti e di non insistere su argomenti
 **꒰ა Grazie per essere passatə dal mio profilo! ໒꒱**
 Siate gentili, non perdete il vostro lato buffo e prendetevi cura di voi. ♡
 ૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა ✧
-<img width="736" height="1124" alt="dfl6gr1-be3d8fd6-098d-4683-a636-3ce154bc1b9a" src="https://github.com/user-attachments/assets/e1788551-a1da-4aed-938e-74855200d9bc" />
+![Uploading Jolyne_carrying_Jotaro.png…]()
 
 ♡ Mes bias ♡
 

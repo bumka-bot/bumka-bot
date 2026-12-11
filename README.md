@@ -1,4 +1,4 @@
-![Uploading 400px-The_Joestar_Family_and_it's_JoJo's.png…]()
+<img width="400" height="705" alt="738147795-8117b021-0724-4a2a-be11-11e8df041875" src="https://github.com/user-attachments/assets/ec6eb653-188c-447d-88bd-4de34f74db3a" />
 
 ꒰ა ♡ ໒꒱ **Il piccolo mondo di Lizmeo** ✧
 

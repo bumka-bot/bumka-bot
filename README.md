@@ -47,4 +47,3 @@ Vi chiedo gentilmente di rispettare i miei gusti e di non insistere su argomenti
 Siate gentili, non perdete il vostro lato buffo e prendetevi cura di voi. ♡
 ૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა ✧
 <img width="1920" height="1080" alt="joseph-joestar-1920-x-1080-wallpaper-93a0cxkvrjn9qx7h" src="https://github.com/user-attachments/assets/6dc8c7c0-a35e-44fb-86d7-a14ef495b2a2" />
-

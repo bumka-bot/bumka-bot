@@ -8,7 +8,7 @@ Der große Durchbruch begann im Oktober 2012, als das Studio David Production da
 
 ꒰ა ♡ ໒꒱ **Il piccolo mondo di Lizmeo** ✧ 
 Pansexual  
-They/Them/Any · 14 anni · 13/10   
+They/Them/Any · 13/10   
 Potete chiamarmi Lizmeo oppure semplicemente Liz!
 **♡ Chi sono**
 Sono una persona gentile, premurosa e piuttosto sensibile. Mi piace stare in compagnia, conoscere nuove persone e fare amicizia. Sono estroversə, vivace e pienə di energia, anche se a volte tendo a pensare troppo alle cose.

@@ -1,7 +1,6 @@
 
 
 <img width="400" height="705" alt="738147795-8117b021-0724-4a2a-be11-11e8df041875" src="https://github.com/user-attachments/assets/ec6eb653-188c-447d-88bd-4de34f74db3a" /> 
-<img width="575" height="73" alt="714780865-cebd48a9-d562-4373-afac-20b5b2ae513f" src="https://github.com/user-attachments/assets/dc9ccf42-5fec-4d98-8ea9-e57679cb2ad6" />
 
 Die Entwicklung der Video- und Anime-Adaptionen von JoJo's Bizarre Adventure erstreckt sich über mehr als drei Jahrzehnte, angefangen bei den ersten Heimvideo-Produktionen Anfang der 1990er Jahre bis hin zu modernen Streaming-Serien.
 In den 1990er und 2000er Jahren erschien JoJo's Bizarre Adventure nicht als wöchentliche Fernsehserie, sondern über das Format OVA (Original Video Animation) direkt für den Heimvideomarkt auf VHS und LaserDisc. Im November 1993 veröffentlichte das Studio A.P.P.P. sechs Episoden, die die zweite Hälfte von Teil 3 (Stardust Crusaders – die Reise durch Ägypten) adaptierten. Diese Umsetzung setzte auf eine düstere Farbgebung, verzichtete weitgehend auf Humor und betonte eine unheimliche Atmosphäre. Sieben Jahre später, zwischen 2000 und 2002, produzierte dasselbe Studio sieben weitere OVA-Folgen, die die erste Hälfte der Reise von Japan nach Ägypten nacherzählten. Im Februar 2007 folgte ein Kinofilm zu Teil 1 (Phantom Blood), der jedoch nur begrenzt in japanischen Kinos lief und aufgrund von Kritik an gestrichenen Handlungssträngen nie auf DVD oder Blu-ray erschien.
@@ -12,4 +11,3 @@ Der große Durchbruch begann im Oktober 2012, als das Studio David Production da
 <h2>
 
 <img width="1920" height="1080" alt="joseph-joestar-1920-x-1080-wallpaper-93a0cxkvrjn9qx7h" src="https://github.com/user-attachments/assets/6dc8c7c0-a35e-44fb-86d7-a14ef495b2a2" />
-<img width="575" height="73" alt="sparkle" src="https://github.com/user-attachments/assets/17f28750-ecf8-4e7e-a568-b6ce276f1f3f" />

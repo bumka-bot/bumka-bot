@@ -8,60 +8,62 @@ Der große Durchbruch begann im Oktober 2012, als das Studio David Production da
 
 <h2>
 
-꒰ა ♡ ໒꒱ **ɪʟ ᴘɪᴄᴄᴏʟᴏ ᴍᴏɴᴅᴏ ᴅɪ ʟɪᴢᴍᴇᴏ** ✧
+<sup>
 
-ᴘᴀɴsᴇxᴜᴀʟ  
-ᴛʜᴇʏ/ᴛʜᴇᴍ/ᴀɴʏ · 13/10  
-ᴘᴏᴛᴇᴛᴇ ᴄʜɪᴀᴍᴀʀᴍɪ ʟɪᴢᴍᴇᴏ ᴏᴘᴘᴜʀᴇ sᴇᴍᴘʟɪᴄᴇᴍᴇɴᴛᴇ ʟɪᴢ!
+꒰ა ♡ ໒꒱ **Il piccolo mondo di Lizmeo** ✧
 
-**♡ ᴄʜɪ sᴏɴᴏ**
+Pansexual  
+They/Them/Any · 13/10  
+Potete chiamarmi Lizmeo oppure semplicemente Liz!
 
-sᴏɴᴏ ᴜɴᴀ ᴘᴇʀsᴏɴᴀ ɢᴇɴᴛɪʟᴇ, ᴘʀᴇᴍᴜʀᴏsᴀ ᴇ ᴘɪᴜᴛᴛᴏsᴛᴏ sᴇɴsɪʙɪʟᴇ. ᴍɪ ᴘɪᴀᴄᴇ sᴛᴀʀᴇ ɪɴ ᴄᴏᴍᴘᴀɢɴɪᴀ, ᴄᴏɴᴏsᴄᴇʀᴇ ɴᴜᴏᴠᴇ ᴘᴇʀsᴏɴᴇ ᴇ ғᴀʀᴇ ᴀᴍɪᴄɪᴢɪᴀ. sᴏɴᴏ ᴇsᴛʀᴏᴠᴇʀsə, ᴠɪᴠᴀᴄᴇ ᴇ ᴘɪᴇɴə ᴅɪ ᴇɴᴇʀɢɪᴀ, ᴀɴᴄʜᴇ sᴇ ᴀ ᴠᴏʟᴛᴇ ᴛᴇɴᴅᴏ ᴀ ᴘᴇɴsᴀʀᴇ ᴛʀᴏᴘᴘᴏ ᴀʟʟᴇ ᴄᴏsᴇ. ʜᴏ ᴜɴ ᴅᴇʙᴏʟᴇ ᴘᴇʀ ʟᴇ ᴘᴇʀsᴏɴᴇ ᴄʜᴇ ʀɪᴄᴏʀᴅᴀɴᴏ ᴀɴᴄʜᴇ ɪ ᴘɪᴄᴄᴏʟɪ ᴅᴇᴛᴛᴀɢʟɪ ᴄʜᴇ ᴍɪ ʀɪɢᴜᴀʀᴅᴀɴᴏ. ᴀᴘᴘʀᴇᴢᴢᴏ ɪ ɢᴇsᴛɪ sɪɴᴄᴇʀɪ, ʟᴀ ᴄᴏᴍᴘʀᴇɴsɪᴏɴᴇ ᴇ ʟᴇ ᴀᴍɪᴄɪᴢɪᴇ ɢᴇɴᴜɪɴᴇ. ғᴏʀsᴇ ɴᴏɴ sᴏɴᴏ sᴇᴍᴘʀᴇ ʙʀᴀᴠə ᴀᴅ ᴇsᴘʀɪᴍᴇʀᴇ ᴄɪò ᴄʜᴇ ᴘʀᴏᴠᴏ, ᴍᴀ ᴛᴇɴɢᴏ ᴅᴀᴠᴠᴇʀᴏ ᴛᴀɴᴛᴏ ᴀʟʟᴇ ᴘᴇʀsᴏɴᴇ ᴄʜᴇ ғᴀɴɴᴏ ᴘᴀʀᴛᴇ ᴅᴇʟʟᴀ ᴍɪᴀ ᴠɪᴛᴀ. ♡
+**♡ Chi sono**
 
-**꒰ა ʟᴇ ᴍɪᴇ ᴄᴏsᴇ ᴘʀᴇғᴇʀɪᴛᴇ ໒꒱**
+Sono una persona gentile, premurosa e piuttosto sensibile. Mi piace stare in compagnia, conoscere nuove persone e fare amicizia. Sono estroversə, vivace e pienə di energia, anche se a volte tendo a pensare troppo alle cose. Ho un debole per le persone che ricordano anche i piccoli dettagli che mi riguardano. Apprezzo i gesti sinceri, la comprensione e le amicizie genuine. Forse non sono sempre bravə a esprimere ciò che provo, ma tengo davvero tanto alle persone che fanno parte della mia vita. ♡
 
-ᴍɪʟᴏ, ᴀʀᴀᴄʜɪᴅɪ, ᴅᴜʀɪᴀɴ ᴇ ʙᴜʀʀᴏ.
+**꒰ა Le mie cose preferite ໒꒱**
 
-ᴍɪ ᴘɪᴀᴄᴄɪᴏɴᴏ ʟᴇ ᴘɪᴄᴄᴏʟᴇ ᴀᴛᴛᴇɴᴢɪᴏɴɪ ᴇ ʟᴇ ᴘᴇʀsᴏɴᴇ ᴄʜᴇ sɪ ʀɪᴄᴏʀᴅᴀɴᴏ ᴅᴇʟʟᴇ ᴍɪᴇ ᴘʀᴇғᴇʀᴇɴᴢᴇ. ᴛᴇɴɢᴏ ᴍᴏʟᴛᴏ ᴀʟʟᴇ ᴍɪᴇ ᴀᴍɪᴄɪᴢɪᴇ ᴇ ᴀᴘᴘʀᴇᴢᴢᴏ ᴄʜɪ sᴀ ᴇssᴇʀᴄɪ ᴄᴏɴ sɪɴᴄᴇʀɪᴛà.
+Milo, arachidi, durian e burro.
 
-**✧ ɪ ᴍɪᴇɪ ғᴀɴᴅᴏᴍ**
+Mi piacciono le piccole attenzioni e le persone che si ricordano delle mie preferenze. Tengo molto alle mie amicizie e apprezzo chi sa esserci con sincerità.
 
-ᴀᴅᴏʀᴏ *ʟᴇ ʙɪᴢᴢᴀʀʀᴇ ᴀᴠᴠᴇɴᴛᴜʀᴇ ᴅɪ ᴊᴏᴊᴏ*! ʜᴏ ɢɪà ᴠɪsᴛᴏ ᴛᴜᴛᴛᴇ ʟᴇ sᴛᴀɢɪᴏɴɪ ᴅɪsᴘᴏɴɪʙɪʟɪ ᴇ ᴀsᴘᴇᴛᴛᴏ ᴄᴏɴ ᴇɴᴛᴜsɪᴀsᴍᴏ ʟᴀ ᴘʀᴏssɪᴍᴀ ᴘᴀʀᴛᴇ.
+**✧ I miei fandom**
 
-ʜᴏ ᴜɴᴀ ɢʀᴀɴᴅɪssɪᴍᴀ ᴀᴍᴍɪʀᴀᴢɪᴏɴᴇ ᴘᴇʀ ʜɪʀᴏʜɪᴋᴏ ᴀʀᴀᴋɪ, sᴇᴍᴘʀᴇ ᴄᴏɴ ᴛᴀɴᴛᴏ ᴀғғᴇᴛᴛᴏ ᴇ ʀɪsᴘᴇᴛᴛᴏ! ☆
+Adoro *Le bizzarre avventure di JoJo*! Ho già visto tutte le stagioni disponibili e aspetto con entusiasmo la prossima parte. Ho una grandissima ammirazione per Hirohiko Araki, sempre con tanto affetto e rispetto! ☆
 
-**♡ ᴄᴏᴘᴘɪᴇ ᴄʜᴇ ᴍɪ ᴘɪᴀᴄᴄɪᴏɴᴏ (ᴏᴛᴘ)**
+**♡ Coppie che mi piacciono (OTP)**
 
-ᴊᴏɴᴀᴛʜᴀɴ x ᴇʀɪɴᴀ (ᴊᴏɴᴀᴇʀɪ)  
-ᴊᴏᴛᴋᴀᴋ  
-ʙʀᴜɴᴏ x ᴀʙʙᴀᴄᴄʜɪᴏ / ᴀʙʙᴀᴄᴄʜɪᴏ x ʙʀᴜɴᴏ  
-ᴀᴋᴀʀɪ x ʀᴏʜᴀɴ  
-ᴅɪᴇɢᴏ x ʜᴏᴛ ᴘᴀɴᴛs  
-ᴅɪᴇɢᴏ x ᴊᴏʜɴɴʏ  
-ɢʏʀᴏ x ᴊᴏʜɴɴʏ  
-ᴊᴏsᴇᴘʜ x ᴄᴀᴇsᴀʀ  
-ᴊᴏᴛᴀʀᴏ x sᴜᴀ ᴍᴏɢʟɪᴇ  
-ᴀɴᴀsᴜɪ x ᴊᴏʟʏɴᴇ / ᴊᴏʟʏɴᴇ x ᴀɴᴀsᴜɪ  
-ᴊᴏᴅɪᴏ x ᴜsᴀɢɪ  
-ᴅʀᴀɢᴏɴᴀ x ᴜsᴀɢɪ / ᴜsᴀɢɪ x ᴅʀᴀɢᴏɴᴀ
+Jonathan x Erina (JonaEri)  
+JotKak  
+Bruno x Abbacchio / Abbacchio x Bruno  
+Akari x Rohan  
+Diego x Hot Pants  
+Diego x Johnny  
+Gyro x Johnny  
+Joseph x Caesar  
+Jotaro x sua moglie  
+Anasui x Jolyne / Jolyne x Anasui  
+Jodio x Usagi  
+Dragona x Usagi / Usagi x Dragona
 
-**୨୧ ᴄᴏᴘᴘɪᴇ ᴄʜᴇ ᴘʀᴇғᴇʀɪsᴄᴏ ᴇᴠɪᴛᴀʀᴇ (ɴᴏᴛᴘ)**
+**୨୧ Coppie che preferisco evitare (NOTP)**
 
-ᴅɪᴏ x ᴊᴏɴᴀᴛʜᴀɴ  
-ᴍɪsᴛᴀ x ɢɪᴏʀɴᴏ  
-ʙʀᴜɴᴏ x ɴᴀʀᴀɴᴄɪᴀ  
-ᴊᴏsᴜᴋᴇ x ʀᴏʜᴀɴ  
-ᴊᴏᴛᴀʀᴏ x ᴊᴏsᴜᴋᴇ  
-ᴊᴏᴛᴀʀᴏ x ᴊᴏʟʏɴᴇ
+Dio x Jonathan  
+Mista x Giorno  
+Bruno x Narancia  
+Josuke x Rohan  
+Jotaro x Josuke  
+Jotaro x Jolyne
 
-**☁️ ʀɪsᴘᴇᴛᴛᴏ ᴇ ʟɪᴍɪᴛɪ ᴘᴇʀsᴏɴᴀʟɪ**
+**☁️ Rispetto e limiti personali**
 
-ᴘʀᴇғᴇʀɪsᴄᴏ ᴇᴠɪᴛᴀʀᴇ ɢʟɪ sᴄʜᴇʀᴢɪ ᴛʀᴏᴘᴘᴏ ᴘᴇsᴀɴᴛɪ, sᴏᴘʀᴀᴛᴛᴜᴛᴛᴏ ǫᴜᴀɴᴅᴏ ʀɪɢᴜᴀʀᴅᴀɴᴏ ɪ ᴍɪᴇɪ ᴀᴍɪᴄɪ ᴏ ǫᴜᴇsᴛɪᴏɴɪ ᴘᴇʀsᴏɴᴀʟɪ. ɴᴏɴ ᴍɪ ᴘɪᴀᴄᴄɪᴏɴᴏ ʟᴇ ᴘʀᴇsᴇ ɪɴ ɢɪʀᴏ ᴇᴄᴄᴇssɪᴠᴇ, ʟᴇ ʙᴀᴛᴛᴜᴛᴇ sᴜʟ ᴄᴏʀᴘᴏ ᴏ sᴜʟʟ'ᴀsᴘᴇᴛᴛᴏ ғɪsɪᴄᴏ ᴅᴇɢʟɪ ᴀʟᴛʀɪ ᴇ ᴛᴜᴛᴛᴏ ᴄɪò ᴄʜᴇ sᴜᴘᴇʀᴀ ɪ ʟɪᴍɪᴛɪ ᴅᴇʟ ʀɪsᴘᴇᴛᴛᴏ. ᴍɪ ᴘɪᴀᴄᴇ sᴄʜᴇʀᴢᴀʀᴇ ᴇ ᴅɪᴠᴇʀᴛɪʀᴍɪ ᴅᴜʀᴀɴᴛᴇ ʟᴇ ᴄᴏɴᴠᴇʀsᴀᴢɪᴏɴɪ, ᴍᴀ ᴘᴇɴsᴏ ᴄʜᴇ ᴄɪ sɪᴀ ᴜɴᴀ ᴅɪғғᴇʀᴇɴᴢᴀ ᴛʀᴀ ᴜɴᴀ ʙᴀᴛᴛᴜᴛᴀ ɪɴɴᴏᴄᴇɴᴛᴇ ᴇ ǫᴜᴀʟᴄᴏsᴀ ᴄʜᴇ ᴘᴜò ғᴇʀɪʀᴇ ᴅᴀᴠᴠᴇʀᴏ ᴜɴᴀ ᴘᴇʀsᴏɴᴀ. ᴠɪ ᴄʜɪᴇᴅᴏ ɢᴇɴᴛɪʟᴍᴇɴᴛᴇ ᴅɪ ʀɪsᴘᴇᴛᴛᴀʀᴇ ɪ ᴍɪᴇɪ ɢᴜsᴛɪ ᴇ ᴅɪ ɴᴏɴ ɪɴsɪsᴛᴇʀᴇ sᴜ ᴀʀɢᴏᴍᴇɴᴛɪ ᴄʜᴇ ᴘᴏᴛʀᴇʙʙᴇʀᴏ ᴍᴇᴛᴛᴇʀᴍɪ ᴀ ᴅɪsᴀɢɪᴏ. ᴘᴇʀ ᴍᴇ sᴏɴᴏ ɪᴍᴘᴏʀᴛᴀɴᴛɪ ʟᴀ sɪɴᴄᴇʀɪᴛà, ʟᴀ ɢᴇɴᴛɪʟᴇᴢᴢᴀ ᴇ ɪʟ ʀɪsᴘᴇᴛᴛᴏ ʀᴇᴄɪᴘʀᴏᴄᴏ. ᴏɢɴᴜɴᴏ ʜᴀ ʟᴇ ᴘʀᴏᴘʀɪᴇ ᴘʀᴇғᴇʀᴇɴᴢᴇ ᴇ ɪ ᴘʀᴏᴘʀɪ ʟɪᴍɪᴛɪ, ᴇ ᴄʀᴇᴅᴏ sɪᴀ ɢɪᴜsᴛᴏ ᴀᴄᴄᴇᴛᴛᴀʀʟɪ sᴇɴᴢᴀ ɢɪᴜᴅɪᴄᴀʀᴇ.
+Preferisco evitare gli scherzi troppo pesanti, soprattutto quando riguardano i miei amici o questioni personali. Non mi piacciono le prese in giro eccessive, le battute sul corpo o sull'aspetto fisico degli altri e tutto ciò che supera i limiti del rispetto. Mi piace scherzare e divertirmi durante le conversazioni, ma penso che ci sia una differenza tra una battuta innocente e qualcosa che può ferire davvero una persona. Vi chiedo gentilmente di rispettare i miei gusti e di non insistere su argomenti che potrebbero mettermi a disagio. Per me sono importanti la sincerità, la gentilezza e il rispetto reciproco. Ognuno ha le proprie preferenze e i propri limiti, e credo sia giusto accettarli senza giudicare.
 
-**꒰ა ɢʀᴀᴢɪᴇ ᴘᴇʀ ᴇssᴇʀᴇ ᴘᴀssᴀᴛə ᴅᴀʟ ᴍɪᴏ ᴘʀᴏғɪʟᴏ! ໒꒱**
+**꒰ა Grazie per essere passatə dal mio profilo! ໒꒱**
 
-sɪᴀᴛᴇ ɢᴇɴᴛɪʟɪ, ɴᴏɴ ᴘᴇʀᴅᴇᴛᴇ ɪʟ ᴠᴏsᴛʀᴏ ʟᴀᴛᴏ ʙᴜғғᴏ ᴇ ᴘʀᴇɴᴅᴇᴛᴇᴠɪ ᴄᴜʀᴀ ᴅɪ ᴠᴏɪ. ♡
+Siate gentili, non perdete il vostro lato buffo e prendetevi cura di voi. ♡
 
 ૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა ✧
+
+</sup>
 
 <img width="1920" height="1080" alt="joseph-joestar-1920-x-1080-wallpaper-93a0cxkvrjn9qx7h" src="https://github.com/user-attachments/assets/6dc8c7c0-a35e-44fb-86d7-a14ef495b2a2" />

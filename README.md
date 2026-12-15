@@ -91,6 +91,7 @@ Bruno x Abbacchio / Abbacchio x Bruno
 Akari x Rohan
 Diego x Hot Pants
 Diego x Johnny
+josuke x yasuho
 Gyro x Johnny
 Joseph x Caesar
 Jotaro x sua moglie

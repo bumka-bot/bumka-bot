@@ -10,28 +10,23 @@ Der große Durchbruch begann im Oktober 2012, als das Studio David Production da
 
 <img width="964" height="768" alt="964px-Jolyne_carrying_Jotaro" src="https://github.com/user-attachments/assets/2fc5f34b-009d-4637-b2c3-c2ecbc8ac1e3" />
 
- ‧₊˚ Parte 1: Phantom Blood (Sangue Fantasma) ‧₊
+₊˚ Partie 1 : Phantom Blood (Sang fantôme) ‧₊
 
- ‧₊˚ Parte 2: Battle Tendency (Tendenza alla Battaglia)‧₊
+‧₊˚ Partie 2 : Battle Tendency (Tendance au combat) ‧₊
 
- ‧₊˚ Parte 3: Stardust Crusaders (I Crociati della Polvere di Stelle)‧₊
+‧₊˚ Partie 3 : Stardust Crusaders (Les Croisés de la poussière d’étoiles) ‧₊
 
- ‧₊˚ Parte 4: Diamond Is Unbreakable (Il Diamante è Infrangibile)‧₊
+‧₊˚ Partie 4 : Diamond Is Unbreakable (Le Diamant est incassable) ‧₊
 
- ‧₊˚ Parte 5: Vento Aureo (Golden Wind)‧₊
+‧₊˚ Partie 5 : Vento Aureo (Vent doré) ‧₊
 
- ‧₊˚ Parte 6: Stone Ocean (Oceano di Pietra)‧₊
+‧₊˚ Partie 6 : Stone Ocean (Océan de pierre) ‧₊
 
- ‧₊˚ Parte 7: Steel Ball Run (La Corsa delle Sfere d'Acciaio)‧₊
- 
- ‧₊˚ Parte 8: JoJolion‧₊
+‧₊˚ Partie 7 : Steel Ball Run (La course des boules d’acier) ‧₊
 
- ‧₊˚ Parte 9: The JOJOLands‧₊
+‧₊˚ Partie 8 : JoJolion ‧₊
 
-
-
-
-
+‧₊˚ Partie 9 : The JOJOLands ‧₊
 
 
 

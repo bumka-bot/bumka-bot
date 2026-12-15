@@ -1,4 +1,5 @@
 
+
 <img width="1200" height="2115" alt="1200px-The_Joestar_Family_and_it&#39;s_JoJo&#39;s" src="https://github.com/user-attachments/assets/d36411a6-a300-405d-a6d9-b419b6f6c006" />
 
 
@@ -126,5 +127,5 @@ E ricordate: bevete acqua, siate gentili e non dimenticatevi di mangiare. ♡
 
 ૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა ✧
 
-<img width="480" height="581" alt="652e8b41c6e8052f90c9151dddb436d5" src="https://github.com/user-attachments/assets/78276cf8-7efd-4eb5-80f8-54b310e047f1" />
 
+<img width="887" height="1400" alt="4d2d19b83c524a87ceb954f2fd3e6b26" src="https://github.com/user-attachments/assets/9f807433-4162-4c51-9491-d96121bfde32" />

@@ -47,7 +47,7 @@ Der große Durchbruch begann im Oktober 2012, als das Studio David Production da
 
 Pansexual
 They/Them/Any · 13/10
-Potete chiamarmi Pui, pya oppure Van Ky!
+Potete chiamarmi piu, pui oppure Van Ky!
 
 ♡ Chi sono
 
